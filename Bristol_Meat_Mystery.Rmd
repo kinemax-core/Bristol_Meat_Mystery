@@ -1,0 +1,262 @@
+---
+title: "Bacterial_outbreak_Bristol"
+author: "Chinmaya Kumar Swain"
+date: "2026-11-12"
+output: html_document
+---
+
+# Setting up working directory from the existing Data directory
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+knitr::opts_knit$set(
+  root.dir = "C:/Users/ek26594/OneDrive/University of Bristol - bioinformatics_projects/bristol_meat_mystery"
+)
+fasta_files <- list.files("data/working_directory", pattern = "\\.fasta$", full.names = TRUE)
+length(fasta_files)
+install.packages("ggplot2")
+```
+
+
+# Reading DNA sequences and calculating distances
+
+```{r proper_msa_pipeline, message=FALSE, warning=FALSE} 
+# 1. Ensure BiocManager and DECIPHER are installed (run once if needed)
+if (!requireNamespace("BiocManager", quietly = TRUE))
+    install.packages("BiocManager")
+
+if (!requireNamespace("DECIPHER", quietly = TRUE))
+    BiocManager::install("DECIPHER")
+
+library(ape)
+library(DECIPHER)
+
+# 1. Define absolute paths
+data_dir <- "C:/Users/ek26594/OneDrive - University of Bristol/bioinformatics_projects/bristol_meat_mystery/data/working_directory"
+results_dir <- "~/bioinformatics_projects/bristol_meat_mystery/results"
+dir.create(results_dir, showWarnings = FALSE, recursive = TRUE)
+
+# 2. Get files and load
+fasta_files <- list.files(data_dir, pattern = "\\.fasta$", full.names = TRUE)
+cat("Loading", length(fasta_files), "FASTA files...\n")
+
+# 3. Read sequences into a DNAStringSet
+dna_set <- readDNAStringSet(fasta_files)
+
+# 4. Perform Multiple Sequence Alignment (MSA)
+cat("Performing Multiple Sequence Alignment (MSA)...\n")
+aligned_set <- AlignSeqs(dna_set, verbose = FALSE)
+
+# 5. Export the aligned sequences safely
+writeXStringSet(aligned_set, filepath = file.path(results_dir, "aligned_sequences.fasta"))
+
+# 6. Convert to DNAbin format for distance calculation
+aligned_dna_bin <- as.DNAbin(aligned_set)
+
+# 7. Calculate pairwise genetic distances
+dist_matrix <- dist.dna(aligned_dna_bin, model = "raw")
+
+# 8. Verify final dimensions (must be 100 x 100)
+cat("Distance matrix dimensions:\n")
+dim(as.matrix(dist_matrix))
+
+```
+```{r}
+as.matrix(dist_matrix)[1:5, 1:5]
+```
+
+
+# The PCoA plot for analysis
+```{r figure_1_pcoa, fig.width=8, fig.height=5, message=FALSE, warning=FALSE}
+library(ape)
+
+# 1. Perform PCoA
+pcoa_result <- cmdscale(dist_matrix, k = 2, eig = TRUE)
+pcoa_coords <- as.data.frame(pcoa_result$points)
+colnames(pcoa_coords) <- c("Axis1", "Axis2")
+pcoa_coords$Outlet <- gsub("_seq.*", "", rownames(as.matrix(dist_matrix)))
+
+# Calculate variance explained
+eig_vals <- pcoa_result$eig
+var_exp <- round(100 * eig_vals / sum(abs(eig_vals)), 1)
+
+# 2. Define a custom, high-visibility color palette (8 distinct colors, avoiding pure yellow)
+outlet_levels <- sort(unique(pcoa_coords$Outlet))
+my_colors <- c("black", "red", "forestgreen", "blue", "darkcyan", "magenta", "darkorange", "purple")
+point_colors <- my_colors[as.factor(pcoa_coords$Outlet)]
+
+# 3. Plot Figure 1
+par(mar = c(5, 4, 4, 10))
+
+# 4. Plot Figure 1
+plot(pcoa_coords$Axis1, pcoa_coords$Axis2, 
+     col = point_colors, pch = 19, cex = 1.2,
+     xlab = paste0("PCoA Axis 1 [", var_exp[1], "%]"),
+     ylab = paste0("PCoA Axis 2 [", var_exp[2], "%]"),
+     main = "Figure 1: PCoA of Bacterial Isolates by Food Outlet")
+
+# 5. Place the legend completely outside in the top-right margin area
+legend("topright", inset = c(-0.19, 0), xpd = TRUE,
+       legend = outlet_levels, 
+       col = my_colors[1:length(outlet_levels)], 
+       pch = 19, cex = 0.7, bty = "n")
+
+# Reset margins back to standard default
+par(mar = c(5, 4, 4, 2) + 0.1)
+```
+# Comparisions for other Axes
+
+```{r scree_plot, fig.width=8, fig.height=5, message=FALSE, warning=FALSE}
+# 1. Run PCoA computing all possible dimensions
+n_samples <- nrow(as.matrix(dist_matrix))
+pcoa_all <- cmdscale(dist_matrix, k = n_samples - 1, eig = TRUE)
+
+# 2. Calculate percentage of variance explained by each axis
+eig_vals <- pcoa_all$eig
+var_per <- 100 * eig_vals / sum(abs(eig_vals))
+cum_var <- cumsum(var_per)
+
+# Determine how many axes to plot (up to 10 or the max available)
+num_axes <- min(10, length(var_per))
+
+# 3. Plot the Scree Plot safely
+plot(1:num_axes, var_per[1:num_axes], type = "b", pch = 19, col = "darkblue",
+     xlab = "PCoA Axis", ylab = "Percentage of Variance (%)",
+     main = "Scree Plot: Variance Explained by Each Axis")
+grid()
+
+# 4. Print cumulative variance milestones safely
+cat("Cumulative variance captured by Axis 1-2: ", round(cum_var[min(2, length(cum_var))], 1), "%\n")
+if(length(cum_var) >= 5) cat("Cumulative variance captured by Axis 1-5: ", round(cum_var[5], 1), "%\n")
+if(length(cum_var) >= 10) cat("Cumulative variance captured by Axis 1-10:", round(cum_var[10], 1), "%\n")
+```
+
+# 3D  PCoA plot for interactive study
+```{r pcoa_3d_interactive, message=FALSE, warning=FALSE} 
+library(plotly)
+
+# 1. Run PCoA with 3 dimensions
+pcoa_3d <- cmdscale(dist_matrix, k = 3, eig = TRUE)
+coords_3d <- as.data.frame(pcoa_3d$points)
+colnames(coords_3d) <- c("Axis1", "Axis2", "Axis3")
+coords_3d$Outlet <- gsub("_seq.*", "", rownames(as.matrix(dist_matrix)))
+
+# Calculate variance explained for the top 3 axes
+eig_vals <- pcoa_3d$eig
+var_exp_3d <- round(100 * eig_vals / sum(abs(eig_vals)), 1)
+
+# 2. Define our custom high-visibility colors
+outlet_colors <- c("black", "red", "forestgreen", "blue", "darkcyan", "magenta", "darkorange", "purple")
+
+# 3. Create the interactive 3D plot
+plot_ly(coords_3d, x = ~Axis1, y = ~Axis2, z = ~Axis3, 
+        color = ~Outlet, colors = outlet_colors,
+        type = "scatter3d", mode = "markers", 
+        marker = list(size = 5)) %>%
+  layout(title = "Interactive 3D PCoA of Bacterial Isolates",
+         scene = list(
+           xaxis = list(title = paste0("Axis 1 [", var_exp_3d[1], "%]")),
+           yaxis = list(title = paste0("Axis 2 [", var_exp_3d[2], "%]")),
+           zaxis = list(title = paste0("Axis 3 [", var_exp_3d[3], "%]"))
+         ))
+```
+# k-means clustering and silhoutte analysis
+```{r}
+library(cluster)
+library(ggplot2)
+
+pcoa_coords <- as.data.frame(pcoa_3d$points)
+colnames(pcoa_coords) <- paste0("PCoA", 1:ncol(pcoa_coords))
+pcoa_dist <- dist(pcoa_coords)
+
+k_values <- 2:8
+mean_silhoutte <- numeric(length(k_values))
+
+for (i in seq_along(k_values)) {
+  km_test <- kmeans(pcoa_coords, centers = k_values[i], nstart = 25)
+  sil <- silhouette(km_test$cluster, pcoa_dist)
+  mean_silhoutte[i] <- mean(sil[, "sil_width"])
+}
+optimal_k <- k_values[which.max(mean_silhoutte)]
+
+set.seed(435)
+km_optimal <- kmeans(pcoa_coords, centers = optimal_k, nstart = 25)
+
+pcoa_coords$Clusters <- factor(km_optimal$cluster)
+
+ggplot(pcoa_coords, aes(x = PCoA1, y = PCoA2, colour = Clusters)) +
+  geom_point(size = 3, alpha = 0.9) +
+  labs(title = "K-means Clustering of Bacterial_isolates sequences", colour = "Cluster") +
+  theme_classic()
+```
+# PCoA of inferred groups
+```{r}
+pcoa_coords$Clusters <- factor(km_optimal$cluster)
+
+ggplot(pcoa_coords, aes(x= PCoA1, y = PCoA2, color = Clusters)) +
+  geom_point(size = 3, alpha = 0.9) +
+  labs(title = "PCoA of Bacterial Isolates Colored by Inferred Clusters",
+       subtitle = paste0("Optimal k = ", optimal_k, " determined via Silhouette Analysis"),
+       x = "PCoA Axis 1", y = "PCoA Axis 2") +
+  theme_classic()
+
+```
+# Connect to Food Clusters according to Food outlet
+```{r}
+library(dplyr)
+library(ggplot2)
+
+# 1. Ensure your data frame has the Outlet column extracted from row names
+# (Assuming row names look like "outlet_01_seq01")
+pcoa_coords$SampleID <- rownames(pcoa_coords)
+pcoa_coords$Outlet <- gsub("_seq.*", "", pcoa_coords$SampleID)
+
+# 2. Create a contingency table (Cluster vs. Food Outlet)
+cluster_outlet_table <- table(Cluster = pcoa_coords$Clusters, Outlet = pcoa_coords$Outlet)
+print("--- Cluster vs Food Outlet Breakdown ---")
+print(cluster_outlet_table)
+
+# 3. Visualize this with a stacked bar plot to see proportions instantly
+ggplot(pcoa_coords, aes(x = Clusters, fill = Outlet)) +
+  geom_bar(position = "fill") +
+  labs(title = "Proportion of Food Outlets within Each Inferred Cluster",
+       x = "Inferred Cluster", y = "Proportion",
+       fill = "Food Outlet") +
+  theme_classic()
+```
+# Exploration before final inference
+```{r}
+library(cluster)
+
+
+pcoa_coords$SampleID <- rownames(pcoa_coords)
+dist_matrix <- as.matrix(dist(pcoa_coords[, c("PCoA1", "PCoA2")]))
+represent_seq <- data.frame(Cluster = 1:4, RepresentativeSample = character(optimal_k), stringAsFactors = FALSE)
+print(table(pcoa_coords$Outlet))
+
+for (i in 1 : optimal_k){
+  cluster_index <- which(pcoa_coords$Clusters == i)
+  sub_dist <- dist_matrix[cluster_index, cluster_index]
+  if (length(cluster_index) == 1){
+    rep_id <- cluster_index[1]
+  }
+  else {
+    total_dist <- rowSums(sub_dist)
+    rep_id <- cluster_index[which.min(total_dist)]
+  }
+    
+  represent_seq$RepresentativeSample[i] <- pcoa_coords$SampleID[rep_id]
+  
+} 
+
+print("------Selected Representative Sequences for step 3-------")
+print(represent_seq)
+
+table(pcoa_coords$Clusters, pcoa_coords$Outlet)
+
+
+
+
+```
+
+
+
