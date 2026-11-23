@@ -236,11 +236,16 @@ ml_tree <- fit_opt$tree
 
 cluster_palette <- c("#E41A1C", "#377EB8", "#4DAF4A", "#984EA3", "#FF7F00")[1:optimal_k]
 tip_cols <- cluster_palette[as.numeric(pcoa_coords$Clusters[match(ml_tree$tip.label, pcoa_coords$SampleID)])]
-
-plot(ml_tree, type = "unrooted", tip.color = tip_cols, cex = 0.30, no.margin = TRUE,
-     main = "Maximum_likelihood Tree Colored by Inferred K-Means Cluster")
-legend("topleft", legend = paste("Cluster", 1:optimal_k), col = cluster_palette, pch = 19, bty = "n")
 ```
+
+```{r}
+par(mar = c(2, 2, 3.5, 2))
+plot(ml_tree, type = "unrooted", tip.color = tip_cols, cex = 0.45,
+     main = "Maximum Likelihood Tree Colored by Inferred K-Means Cluster")
+legend("topleft", legend = paste("Cluster", 1:optimal_k),
+       col = cluster_palette, pch = 19, bty = "n", cex = 0.85)
+```
+
 # Saving the sequences from each cluster 
 ```{r}
 # Final Step: Select Medoid Representatives and Export FASTA for NCBI BLAST
@@ -272,6 +277,8 @@ names(rep_seqs) <- paste0("Cluster_", represent_seq$Cluster, "_", represent_seq$
 output_fasta <- "results/cluster_representatives.fasta"
 writeXStringSet(rep_seqs, filepath = output_fasta)
 cat("saved representative sequences to:", output_fasta, "\n")
+
+# the sequences selected form each cluster as the clusters represent the genetically close sequences and outlets are just the site of sample collection. these sequences were calculated for pairwise distance, then used the distances for PCoA, k-means, and silhoutte analysis which after confirmation was used for final PCoA plot. For representative sequences from each group, we used medoid centers from each cluster - the sequence which has maximum connecting distances from other sequences and has lowest average distance overall. such sequences were compiled into a FASTA file stored in GitHub.
 ```
 
 
