@@ -280,6 +280,20 @@ cat("saved representative sequences to:", output_fasta, "\n")
 
 # the sequences selected form each cluster as the clusters represent the genetically close sequences and outlets are just the site of sample collection. these sequences were calculated for pairwise distance, then used the distances for PCoA, k-means, and silhoutte analysis which after confirmation was used for final PCoA plot. For representative sequences from each group, we used medoid centers from each cluster - the sequence which has maximum connecting distances from other sequences and has lowest average distance overall. such sequences were compiled into a FASTA file stored in GitHub.
 ```
+#MSA viewer for the MSA file 
+```{r}
+library(ape)
+library(here)
+
+tree_path <- here("results", "MSA", "IQTREE_results", "rpoB_ml.treefile")
+ml_tree <- read.tree(tree_path)
+
+# Root on the E. coli outgroup
+rooted_tree <- root(ml_tree, outgroup = "OUTGROUP_NP_418414.1_Escherichia_coli", resolve.root = TRUE)
+
+plot(rooted_tree, cex = 0.8, main = "Rooted ML rpoB Tree (Trimmed Alignment)")
+nodelabels(cex = 0.65, frame = "none")
+```
 
 
 

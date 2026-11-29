@@ -1,0 +1,164 @@
+IQ-TREE version 3.1.4 for Linux x86 64-bit built Sep 10 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    chinmayakumarswain (AVX512, FMA3, 23 GB RAM)
+Command: /home/chinmayakumarswain/Downloads/iqtree-3.1.4-Linux/bin/iqtree3_intel -s msa_rpoB_trimmed.fasta -st AA -m MFP -B 1000 --alrt 1000 --seed 42 --prefix rpoB_ml
+Seed:    42 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sun Nov 29 20:48:51 2026
+Kernel:  AVX+FMA - 1 threads (16 CPU cores detected)
+
+HINT: Use -nt option to specify number of threads because your CPU has 16 cores!
+HINT: -nt AUTO will automatically determine the best number of threads to use.
+
+Reading alignment file msa_rpoB_trimmed.fasta ... Fasta format detected
+Reading fasta file: done in 0.000509024 secs using 12.57% CPU
+Alignment most likely contains protein sequences
+Constructing alignment: done in 0.000691175 secs using 86.81% CPU
+Alignment has 21 sequences with 1247 columns, 839 distinct patterns
+679 parsimony-informative, 140 singleton sites, 428 constant sites
+                                                        Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 3.09944e-05 secs using 103.2% CPU
+   1  OUTGROUP_NP_418414.1_Escherichia_coli                    13.71%    passed     81.35%
+   2  Cluster_1_outlet_01_seq016                               15.00%    passed     98.27%
+   3  RefC1_WP_349740336.1_Staphylococcus_aureus               15.00%    passed     98.52%
+   4  RefC1_WP_041613831.1_Staphylococcus_pasteuri             15.00%    passed     97.36%
+   5  RefC1_MIM4195107.1_Staphylococcus_aureus                 18.20%    passed     98.44%
+   6  RefC1_WP_129065494.1_Macrococcus_sp._DPC7161             15.00%    passed     99.63%
+   7  Cluster_2_outlet_06_seq023                                5.93%    passed     99.73%
+   8  RefC2_WP_280948793.1_Lactiplantibacillus_plantarum        5.93%    passed     99.54%
+   9  RefC2_WP_318766831.1_Lactiplantibacillus                  5.93%    passed     99.90%
+  10  RefC2_WP_057778666.1_Paucilactobacillus_vaccinostercus    5.93%    passed     99.94%
+  11  RefC2_WP_157047113.1_Liquorilactobacillus                 5.93%    passed     86.16%
+  12  Cluster_3_outlet_08_seq003                                9.06%    passed     99.97%
+  13  RefC3_WP_250237484.1_Bifidobacterium_longum               9.06%    passed     99.91%
+  14  RefC3_WP_026642872.1_Bifidobacterium_tsurumiense          9.06%    passed     99.81%
+  15  RefC3_WP_439729288.1_Bifidobacterium_sp.                  9.06%    passed     99.85%
+  16  RefC3_WP_296157868.1_uncultured_Gardnerella_sp.           9.06%    passed     99.69%
+  17  Cluster_4_outlet_08_seq093                                7.14%    passed     75.87%
+  18  RefC4_WP_188806039.1_Citricoccus_zhacaiensis              7.14%    passed     98.82%
+  19  RefC4_WP_110097938.1_Auritidibacter_sp._NML100628         7.14%    passed     93.70%
+  20  RefC4_WP_278856784.1_Kocuria_palustris                    7.22%    passed     73.34%
+  21  RefC4_MFC0581812.1_Micrococcoides_hystricis               8.66%    passed     96.50%
+****  TOTAL                                                     9.72%  0 sequences failed composition chi2 test (p-value<5%; df=19)
+Checking for duplicate sequences: done in 5.29289e-05 secs using 100.1% CPU
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.002 seconds
+Perform fast likelihood tree search using LG+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -15048.096
+Optimal log-likelihood: -15047.712
+Proportion of invariable sites: 0.145
+Gamma shape alpha: 0.793
+Parameters optimization took 1 rounds (0.060 sec)
+Time for fast ML tree search: 0.608 seconds
+
+NOTE: ModelFinder requires 31 MB RAM!
+ModelFinder will test up to 1232 protein models (sample size: 1247 epsilon: 0.100) ...
+Akaike Information Criterion:           LG+F+R3
+Corrected Akaike Information Criterion: LG+F+R3
+Bayesian Information Criterion:         LG+R3
+Best-fit model: LG+R3 chosen according to BIC
+
+All model information printed to rpoB_ml.model.gz
+CPU time for ModelFinder: 44.487 seconds (0h:0m:44s)
+Wall-clock time for ModelFinder: 44.509 seconds (0h:0m:44s)
+Generating 1000 samples for ultrafast bootstrap (seed: 42)...
+
+NOTE: 11 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -15035.900
+2. Current log-likelihood: -15034.746
+Optimal log-likelihood: -15034.693
+Site proportion and rates:  (0.481,0.121) (0.377,1.013) (0.142,3.939)
+Parameters optimization took 2 rounds (0.139 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.00956392 secs using 100% CPU
+Computing ML distances took 0.009663 sec (of wall-clock time) 0.009661 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 4.60148e-05 secs using 99.97% CPU
+Constructing RapidNJ tree: done in 8.01086e-05 secs
+Computing RapidNJ tree took 0.000186 sec (of wall-clock time) 0.000051 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -15063.676
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.114 second
+Computing log-likelihood of 98 initial trees ... 0.933 seconds
+Current best score: -15034.693
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -15034.692
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 2: -15033.847
+Iteration 10 / LogL: -15034.755 / Time: 0h:0m:46s
+UPDATE BEST LOG-LIKELIHOOD: -15033.846
+Iteration 20 / LogL: -15034.874 / Time: 0h:0m:48s
+Finish initializing candidate tree set (3)
+Current best tree score: -15033.846 / CPU time: 3.446
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+UPDATE BEST LOG-LIKELIHOOD: -15033.844
+UPDATE BEST LOG-LIKELIHOOD: -15033.844
+Iteration 30 / LogL: -15033.927 / Time: 0h:0m:50s (0h:0m:13s left)
+Iteration 40 / LogL: -15036.214 / Time: 0h:0m:51s (0h:0m:11s left)
+Iteration 50 / LogL: -15033.864 / Time: 0h:0m:53s (0h:0m:9s left)
+Log-likelihood cutoff on original alignment: -15076.929
+Iteration 60 / LogL: -15033.860 / Time: 0h:0m:55s (0h:0m:7s left)
+Iteration 70 / LogL: -15033.902 / Time: 0h:0m:56s (0h:0m:5s left)
+Iteration 80 / LogL: -15041.693 / Time: 0h:0m:58s (0h:0m:3s left)
+Iteration 90 / LogL: -15034.378 / Time: 0h:1m:0s (0h:0m:2s left)
+Iteration 100 / LogL: -15033.846 / Time: 0h:1m:1s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -15076.929
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 1.000
+TREE SEARCH COMPLETED AFTER 103 ITERATIONS / Time: 0h:1m:2s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -15033.844
+2. Current log-likelihood: -15033.831
+Optimal log-likelihood: -15033.823
+Site proportion and rates:  (0.477,0.119) (0.375,0.990) (0.147,3.878)
+Parameters optimization took 2 rounds (0.128 sec)
+BEST SCORE FOUND : -15033.823
+
+Testing tree branches by SH-like aLRT with 1000 replicates...
+0.201 sec.
+Creating bootstrap support values...
+Split supports printed to NEXUS file rpoB_ml.splits.nex
+Total tree length: 3.791
+
+Total number of iterations: 103
+CPU time used for tree search: 17.917 sec (0h:0m:17s)
+Wall-clock time used for tree search: 17.776 sec (0h:0m:17s)
+Total CPU time used: 63.018 sec (0h:1m:3s)
+Total wall-clock time used: 62.849 sec (0h:1m:2s)
+
+Computing bootstrap consensus tree...
+Reading input file rpoB_ml.splits.nex...
+21 taxa and 68 splits.
+Consensus tree written to rpoB_ml.contree
+Reading input trees file rpoB_ml.contree
+Log-likelihood of consensus tree: -15033.825
+
+Analysis results written to: 
+  IQ-TREE report:                rpoB_ml.iqtree
+  Maximum-likelihood tree:       rpoB_ml.treefile
+  Likelihood distances:          rpoB_ml.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          rpoB_ml.splits.nex
+  Consensus tree:                rpoB_ml.contree
+  Screen log file:               rpoB_ml.log
+
+Date and Time: Sun Nov 29 20:49:54 2026
