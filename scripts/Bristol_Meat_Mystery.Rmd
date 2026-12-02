@@ -150,7 +150,7 @@ ggplot(pcoa_coords, aes(x = PCoA1, y = PCoA2, color = Clusters, shape = Outlet))
   geom_point(size = 3, alpha = 0.9) +
   scale_shape_manual(values = 1:length(unique(pcoa_coords$Outlet))) +
   labs(title = "PCoA of Bacterial Isolates by Inferred Cluster & Outlet",
-       subtitle = paste0("Model: K80 | Optimal k = ", optimal_k, " (Max Mean Silhouette = ", round(max(mean_silhouette), 3), ")"),
+       subtitle = paste0("Model: TN93 | Optimal k = ", optimal_k, " (Max Mean Silhouette = ", round(max(mean_silhouette), 3), ")"),
        x = paste0("PCoA1 (", round(var_per[1], 1), "%)"),
        y = paste0("PCoA2 (", round(var_per[2], 1), "%)")) +
   theme_classic()
@@ -224,7 +224,7 @@ print(represent_seq)
 table(pcoa_coords$Clusters, pcoa_coords$Outlet)
 ```
 
-# Phylogenetic tree
+# Phylogenetic tree for exploration
 ```{r}
 nj_tree <- nj(dist_matrix)
 
@@ -280,6 +280,7 @@ cat("saved representative sequences to:", output_fasta, "\n")
 
 # the sequences selected form each cluster as the clusters represent the genetically close sequences and outlets are just the site of sample collection. these sequences were calculated for pairwise distance, then used the distances for PCoA, k-means, and silhoutte analysis which after confirmation was used for final PCoA plot. For representative sequences from each group, we used medoid centers from each cluster - the sequence which has maximum connecting distances from other sequences and has lowest average distance overall. such sequences were compiled into a FASTA file stored in GitHub.
 ```
+
 #MSA viewer for the MSA file 
 ```{r}
 library(ape)
