@@ -1,0 +1,41 @@
+Query_ID,Accession,Identity_PCT,E-Value,Bit-Score,Align_length,Hit_Title
+Cluster_1_outlet_01_seq016,OZ455852,95.45,0.0,5295.46,3320,"gi|3264518203|emb|OZ455852.1| Staphylococcus aureus isolate STAU1067 genome assembly, chromosome: 1"
+Cluster_1_outlet_01_seq016,CP075513,95.45,0.0,5295.46,3320,gi|2045432948|gb|CP075513.1| Staphylococcus aureus strain Colony170 chromosome
+Cluster_1_outlet_01_seq016,CP049572,95.45,0.0,5295.46,3320,"gi|1908598849|gb|CP049572.1| Staphylococcus aureus strain pt176 chromosome, complete genome"
+Cluster_1_outlet_01_seq016,CP049569,95.45,0.0,5295.46,3320,"gi|1908593200|gb|CP049569.1| Staphylococcus aureus strain pt178 chromosome, complete genome"
+Cluster_1_outlet_01_seq016,CP030654,95.45,0.0,5295.46,3320,"gi|1760442139|gb|CP030654.1| Staphylococcus aureus strain ER01746.3 chromosome, complete genome"
+Cluster_1_outlet_01_seq016,OZ564533,95.42,0.0,5289.92,3320,"gi|3403990055|emb|OZ564533.1| Staphylococcus aureus isolate NCTC_14245 genome assembly, chromosome: 1"
+Cluster_1_outlet_01_seq016,CP175892,95.42,0.0,5289.92,3320,"gi|3342568689|gb|CP175892.1| Staphylococcus aureus strain AMM20230620barcode01 chromosome, complete genome"
+Cluster_1_outlet_01_seq016,OZ456410,95.42,0.0,5289.92,3320,"gi|3264518238|emb|OZ456410.1| Staphylococcus aureus isolate STAU291 genome assembly, chromosome: 1"
+Cluster_1_outlet_01_seq016,OZ456587,95.42,0.0,5289.92,3320,"gi|3264332721|emb|OZ456587.1| Staphylococcus aureus isolate STAU575 genome assembly, chromosome: 1"
+Cluster_1_outlet_01_seq016,OZ455921,95.42,0.0,5289.92,3320,"gi|3264332547|emb|OZ455921.1| Staphylococcus aureus isolate STAU374 genome assembly, chromosome: 1"
+Cluster_2_outlet_06_seq023,CP165976,95.44,0.0,5762.67,3615,"gi|3374735010|gb|CP165976.1| Lactiplantibacillus plantarum strain HME10 chromosome, complete genome"
+Cluster_2_outlet_06_seq023,CP156959,95.44,0.0,5762.67,3615,"gi|3291997026|gb|CP156959.1| Lactiplantibacillus plantarum strain P87 chromosome, complete genome"
+Cluster_2_outlet_06_seq023,CP138486,95.44,0.0,5762.67,3615,"gi|2621934924|gb|CP138486.1| Lactiplantibacillus plantarum strain GA_C_14 chromosome, complete genome"
+Cluster_2_outlet_06_seq023,CP071449,95.44,0.0,5762.67,3615,"gi|2006035814|gb|CP071449.1| Lactiplantibacillus plantarum strain AR195 chromosome, complete genome"
+Cluster_2_outlet_06_seq023,CP179939,95.41,0.0,5757.13,3615,"gi|2904243525|gb|CP179939.1| Lactiplantibacillus plantarum strain OBM7 chromosome, complete genome"
+Cluster_2_outlet_06_seq023,CP170480,95.41,0.0,5757.13,3615,"gi|2813903887|gb|CP170480.1| Lactiplantibacillus plantarum strain LP01 chromosome, complete genome"
+Cluster_2_outlet_06_seq023,CP169422,95.41,0.0,5757.13,3615,"gi|2805285061|gb|CP169422.1| Lactiplantibacillus plantarum strain GBW-LP001 chromosome, complete genome"
+Cluster_2_outlet_06_seq023,CP160637,95.41,0.0,5757.13,3615,"gi|2774351609|gb|CP160637.1| Lactiplantibacillus plantarum strain AUSA004 chromosome, complete genome"
+Cluster_2_outlet_06_seq023,CP151432,95.41,0.0,5757.13,3615,"gi|2870213291|gb|CP151432.1| Lactiplantibacillus plantarum strain TCI227 chromosome, complete genome"
+Cluster_2_outlet_06_seq023,CP150141,95.41,0.0,5757.13,3615,gi|2710087002|gb|CP150141.1| Lactiplantibacillus plantarum strain SBS-CC-2127 chromosome
+Cluster_3_outlet_08_seq003,CP139157,97.48,0.0,5890.09,3450,gi|2625479002|gb|CP139157.1| Bifidobacterium longum strain YGMCC0077 chromosome
+Cluster_3_outlet_08_seq003,CP049767,97.48,0.0,5890.09,3450,gi|2210138518|gb|CP049767.1| Bifidobacterium longum subsp. longum strain BP chromosome
+Cluster_3_outlet_08_seq003,CP137052,97.48,0.0,5890.09,3450,gi|2609614868|gb|CP137052.1| Bifidobacterium longum strain YGMCC0618 chromosome
+Cluster_3_outlet_08_seq003,CP065209,97.48,0.0,5890.09,3450,"gi|2165059635|gb|CP065209.1| Bifidobacterium longum subsp. longum strain BB-46 chromosome, complete genome"
+Cluster_3_outlet_08_seq003,CP070995,97.48,0.0,5890.09,3450,"gi|1995733154|gb|CP070995.1| Bifidobacterium longum subsp. longum strain KCTC 3128 chromosome, complete genome"
+Cluster_3_outlet_08_seq003,AP010888,97.48,0.0,5890.09,3450,"gi|320455049|dbj|AP010888.1| Bifidobacterium longum subsp. longum JCM 1217 DNA, complete genome"
+Cluster_3_outlet_08_seq003,LR134369,97.48,0.0,5890.09,3450,"gi|1540017970|emb|LR134369.1| Bifidobacterium longum strain NCTC11818 genome assembly, chromosome: 1"
+Cluster_3_outlet_08_seq003,OZ543646,96.81,0.0,5762.67,3450,"gi|3389075700|emb|OZ543646.1| Bifidobacterium longum strain CNGBoF3MHA01003B genome assembly, chromosome: 1"
+Cluster_3_outlet_08_seq003,OZ543518,96.81,0.0,5762.67,3450,"gi|3389075569|emb|OZ543518.1| Bifidobacterium longum strain CNGBmF3MHA01002B genome assembly, chromosome: 1"
+Cluster_3_outlet_08_seq003,OZ543291,96.81,0.0,5762.67,3450,"gi|3389075340|emb|OZ543291.1| Bifidobacterium longum strain CNGBmF3MHA01001B genome assembly, chromosome: 1"
+Cluster_4_outlet_08_seq093,CP035298,97.12,0.0,5917.79,3507,"gi|1678607650|gb|CP035298.1| Micrococcus luteus strain ATCC 4698 chromosome, complete genome"
+Cluster_4_outlet_08_seq093,LS483396,97.12,0.0,5917.79,3507,"gi|1403424449|emb|LS483396.1| Micrococcus luteus strain NCTC2665 genome assembly, chromosome: 1"
+Cluster_4_outlet_08_seq093,CP007437,97.12,0.0,5917.79,3507,gi|758182997|gb|CP007437.1| Micrococcus luteus strain trpE16 genome
+Cluster_4_outlet_08_seq093,CP001628,97.12,0.0,5917.79,3507,"gi|239837778|gb|CP001628.1| Micrococcus luteus NCTC 2665, complete genome"
+Cluster_4_outlet_08_seq093,CP066288,96.49,0.0,5795.91,3507,gi|1949953231|gb|CP066288.1| Micrococcus luteus strain FDAARGOS_1034 chromosome
+Cluster_4_outlet_08_seq093,CP176570,96.46,0.0,5790.37,3507,"gi|2873038046|gb|CP176570.1| Micrococcus luteus strain SZ.RS01 chromosome, complete genome"
+Cluster_4_outlet_08_seq093,CP041689,96.46,0.0,5790.37,3507,"gi|1796953946|gb|CP041689.1| Micrococcus luteus strain 10240 chromosome, complete genome"
+Cluster_4_outlet_08_seq093,CP046319,96.46,0.0,5790.37,3507,"gi|1780477794|gb|CP046319.1| Micrococcus luteus strain FDAARGOS_677 chromosome, complete genome"
+Cluster_4_outlet_08_seq093,CP025616,96.46,0.0,5790.37,3507,"gi|1666025147|gb|CP025616.2| Micrococcus luteus strain SGAir0127 chromosome, complete genome"
+Cluster_4_outlet_08_seq093,CP125290,96.46,0.0,5790.37,3507,"gi|2506638323|gb|CP125290.1| Micrococcus luteus strain TJPT4 chromosome, complete genome"
