@@ -79,7 +79,7 @@ as.matrix(dist_dna)[1:5, 1:5]
 ```
 
 
-# The PCoA plot for analysis
+# The PCoA plot 2D and 3D for analysis
 ```{r figure_1_pcoa, fig.width=8, fig.height=5, message=FALSE, warning=FALSE}
 
 # 1. Perform PCoA on the distance matrix using cmdscale function
@@ -123,8 +123,20 @@ plot_ly(pcoa_coords, x = ~PCoA1, y = ~PCoA2, z = ~PCoA3,
            zaxis = list(title = paste0("PCoA3 [", round(var_per[3], 1), "%]"))
          ))
 
-```
+# 2D simple PCoA for easy viewing
+ggplot(pcoa_coords, aes(x = PCoA1, y = PCoA2, color = Outlet))+
+  geom_point(size = 3)+
+  scale_color_manual(values = outlet_colors)+
+  labs(
+    title = "2D PCoA of Bacterial isolates by Food outlet",
+    x = paste0("PCoA1 (", round(var_per[1], 1), "%)"),
+    y = paste0("PCoA2 (", round(var_per[2], 1), "%)"),
+    color = "Food Outlet"
+  )+
+  theme_classic()
 
+```
+#
 
 # k-means clustering and silhoutte analysis
 ```{r} 
