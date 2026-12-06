@@ -1,5 +1,5 @@
 # Bristol_Meat_Mystery
-A working pipeline for detection of infectious pathogen in food outlets in Bristol as the reason behind the foodborne disease outbreak
+A working pipeline for detection of infectious pathogen in food outlets in Bristol as the reason behind the foodborne disease outbreak in Bristol.
 
 ## File map
 ```text
