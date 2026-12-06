@@ -10,21 +10,12 @@
     },
     {
         "Query_ID": "Cluster_1_outlet_01_seq016",
-        "Accession": "CP075513",
+        "Accession": "CP030654",
         "Identity_PCT": 95.45,
         "E-Value": 0.0,
         "Bit-Score": 5295.46,
         "Align_length": 3320,
-        "Hit_Title": "gi|2045432948|gb|CP075513.1| Staphylococcus aureus strain Colony170 chromosome"
-    },
-    {
-        "Query_ID": "Cluster_1_outlet_01_seq016",
-        "Accession": "CP049572",
-        "Identity_PCT": 95.45,
-        "E-Value": 0.0,
-        "Bit-Score": 5295.46,
-        "Align_length": 3320,
-        "Hit_Title": "gi|1908598849|gb|CP049572.1| Staphylococcus aureus strain pt176 chromosome, complete genome"
+        "Hit_Title": "gi|1760442139|gb|CP030654.1| Staphylococcus aureus strain ER01746.3 chromosome, complete genome"
     },
     {
         "Query_ID": "Cluster_1_outlet_01_seq016",
@@ -37,21 +28,21 @@
     },
     {
         "Query_ID": "Cluster_1_outlet_01_seq016",
-        "Accession": "CP030654",
+        "Accession": "CP049572",
         "Identity_PCT": 95.45,
         "E-Value": 0.0,
         "Bit-Score": 5295.46,
         "Align_length": 3320,
-        "Hit_Title": "gi|1760442139|gb|CP030654.1| Staphylococcus aureus strain ER01746.3 chromosome, complete genome"
+        "Hit_Title": "gi|1908598849|gb|CP049572.1| Staphylococcus aureus strain pt176 chromosome, complete genome"
     },
     {
         "Query_ID": "Cluster_1_outlet_01_seq016",
-        "Accession": "OZ564533",
-        "Identity_PCT": 95.42,
+        "Accession": "CP075513",
+        "Identity_PCT": 95.45,
         "E-Value": 0.0,
-        "Bit-Score": 5289.92,
+        "Bit-Score": 5295.46,
         "Align_length": 3320,
-        "Hit_Title": "gi|3403990055|emb|OZ564533.1| Staphylococcus aureus isolate NCTC_14245 genome assembly, chromosome: 1"
+        "Hit_Title": "gi|2045432948|gb|CP075513.1| Staphylococcus aureus strain Colony170 chromosome"
     },
     {
         "Query_ID": "Cluster_1_outlet_01_seq016",
@@ -64,299 +55,38 @@
     },
     {
         "Query_ID": "Cluster_1_outlet_01_seq016",
-        "Accession": "OZ456410",
+        "Accession": "CP180960",
         "Identity_PCT": 95.42,
         "E-Value": 0.0,
         "Bit-Score": 5289.92,
         "Align_length": 3320,
-        "Hit_Title": "gi|3264518238|emb|OZ456410.1| Staphylococcus aureus isolate STAU291 genome assembly, chromosome: 1"
+        "Hit_Title": "gi|3342620775|gb|CP180960.1| Staphylococcus aureus strain AMM202306bbarcode12 chromosome, complete genome"
     },
     {
         "Query_ID": "Cluster_1_outlet_01_seq016",
-        "Accession": "OZ456587",
+        "Accession": "OZ564533",
         "Identity_PCT": 95.42,
         "E-Value": 0.0,
         "Bit-Score": 5289.92,
         "Align_length": 3320,
-        "Hit_Title": "gi|3264332721|emb|OZ456587.1| Staphylococcus aureus isolate STAU575 genome assembly, chromosome: 1"
+        "Hit_Title": "gi|3403990055|emb|OZ564533.1| Staphylococcus aureus isolate NCTC_14245 genome assembly, chromosome: 1"
     },
     {
         "Query_ID": "Cluster_1_outlet_01_seq016",
-        "Accession": "OZ455921",
+        "Accession": "CP180986",
         "Identity_PCT": 95.42,
         "E-Value": 0.0,
         "Bit-Score": 5289.92,
         "Align_length": 3320,
-        "Hit_Title": "gi|3264332547|emb|OZ455921.1| Staphylococcus aureus isolate STAU374 genome assembly, chromosome: 1"
+        "Hit_Title": "gi|3342634767|gb|CP180986.1| Staphylococcus aureus strain AMM20230329barcode02 chromosome, complete genome"
     },
     {
-        "Query_ID": "Cluster_2_outlet_06_seq023",
-        "Accession": "CP165976",
-        "Identity_PCT": 95.44,
+        "Query_ID": "Cluster_1_outlet_01_seq016",
+        "Accession": "CP180988",
+        "Identity_PCT": 95.42,
         "E-Value": 0.0,
-        "Bit-Score": 5762.67,
-        "Align_length": 3615,
-        "Hit_Title": "gi|3374735010|gb|CP165976.1| Lactiplantibacillus plantarum strain HME10 chromosome, complete genome"
-    },
-    {
-        "Query_ID": "Cluster_2_outlet_06_seq023",
-        "Accession": "CP156959",
-        "Identity_PCT": 95.44,
-        "E-Value": 0.0,
-        "Bit-Score": 5762.67,
-        "Align_length": 3615,
-        "Hit_Title": "gi|3291997026|gb|CP156959.1| Lactiplantibacillus plantarum strain P87 chromosome, complete genome"
-    },
-    {
-        "Query_ID": "Cluster_2_outlet_06_seq023",
-        "Accession": "CP138486",
-        "Identity_PCT": 95.44,
-        "E-Value": 0.0,
-        "Bit-Score": 5762.67,
-        "Align_length": 3615,
-        "Hit_Title": "gi|2621934924|gb|CP138486.1| Lactiplantibacillus plantarum strain GA_C_14 chromosome, complete genome"
-    },
-    {
-        "Query_ID": "Cluster_2_outlet_06_seq023",
-        "Accession": "CP071449",
-        "Identity_PCT": 95.44,
-        "E-Value": 0.0,
-        "Bit-Score": 5762.67,
-        "Align_length": 3615,
-        "Hit_Title": "gi|2006035814|gb|CP071449.1| Lactiplantibacillus plantarum strain AR195 chromosome, complete genome"
-    },
-    {
-        "Query_ID": "Cluster_2_outlet_06_seq023",
-        "Accession": "CP179939",
-        "Identity_PCT": 95.41,
-        "E-Value": 0.0,
-        "Bit-Score": 5757.13,
-        "Align_length": 3615,
-        "Hit_Title": "gi|2904243525|gb|CP179939.1| Lactiplantibacillus plantarum strain OBM7 chromosome, complete genome"
-    },
-    {
-        "Query_ID": "Cluster_2_outlet_06_seq023",
-        "Accession": "CP170480",
-        "Identity_PCT": 95.41,
-        "E-Value": 0.0,
-        "Bit-Score": 5757.13,
-        "Align_length": 3615,
-        "Hit_Title": "gi|2813903887|gb|CP170480.1| Lactiplantibacillus plantarum strain LP01 chromosome, complete genome"
-    },
-    {
-        "Query_ID": "Cluster_2_outlet_06_seq023",
-        "Accession": "CP169422",
-        "Identity_PCT": 95.41,
-        "E-Value": 0.0,
-        "Bit-Score": 5757.13,
-        "Align_length": 3615,
-        "Hit_Title": "gi|2805285061|gb|CP169422.1| Lactiplantibacillus plantarum strain GBW-LP001 chromosome, complete genome"
-    },
-    {
-        "Query_ID": "Cluster_2_outlet_06_seq023",
-        "Accession": "CP160637",
-        "Identity_PCT": 95.41,
-        "E-Value": 0.0,
-        "Bit-Score": 5757.13,
-        "Align_length": 3615,
-        "Hit_Title": "gi|2774351609|gb|CP160637.1| Lactiplantibacillus plantarum strain AUSA004 chromosome, complete genome"
-    },
-    {
-        "Query_ID": "Cluster_2_outlet_06_seq023",
-        "Accession": "CP151432",
-        "Identity_PCT": 95.41,
-        "E-Value": 0.0,
-        "Bit-Score": 5757.13,
-        "Align_length": 3615,
-        "Hit_Title": "gi|2870213291|gb|CP151432.1| Lactiplantibacillus plantarum strain TCI227 chromosome, complete genome"
-    },
-    {
-        "Query_ID": "Cluster_2_outlet_06_seq023",
-        "Accession": "CP150141",
-        "Identity_PCT": 95.41,
-        "E-Value": 0.0,
-        "Bit-Score": 5757.13,
-        "Align_length": 3615,
-        "Hit_Title": "gi|2710087002|gb|CP150141.1| Lactiplantibacillus plantarum strain SBS-CC-2127 chromosome"
-    },
-    {
-        "Query_ID": "Cluster_3_outlet_08_seq003",
-        "Accession": "CP139157",
-        "Identity_PCT": 97.48,
-        "E-Value": 0.0,
-        "Bit-Score": 5890.09,
-        "Align_length": 3450,
-        "Hit_Title": "gi|2625479002|gb|CP139157.1| Bifidobacterium longum strain YGMCC0077 chromosome"
-    },
-    {
-        "Query_ID": "Cluster_3_outlet_08_seq003",
-        "Accession": "CP049767",
-        "Identity_PCT": 97.48,
-        "E-Value": 0.0,
-        "Bit-Score": 5890.09,
-        "Align_length": 3450,
-        "Hit_Title": "gi|2210138518|gb|CP049767.1| Bifidobacterium longum subsp. longum strain BP chromosome"
-    },
-    {
-        "Query_ID": "Cluster_3_outlet_08_seq003",
-        "Accession": "CP137052",
-        "Identity_PCT": 97.48,
-        "E-Value": 0.0,
-        "Bit-Score": 5890.09,
-        "Align_length": 3450,
-        "Hit_Title": "gi|2609614868|gb|CP137052.1| Bifidobacterium longum strain YGMCC0618 chromosome"
-    },
-    {
-        "Query_ID": "Cluster_3_outlet_08_seq003",
-        "Accession": "CP065209",
-        "Identity_PCT": 97.48,
-        "E-Value": 0.0,
-        "Bit-Score": 5890.09,
-        "Align_length": 3450,
-        "Hit_Title": "gi|2165059635|gb|CP065209.1| Bifidobacterium longum subsp. longum strain BB-46 chromosome, complete genome"
-    },
-    {
-        "Query_ID": "Cluster_3_outlet_08_seq003",
-        "Accession": "CP070995",
-        "Identity_PCT": 97.48,
-        "E-Value": 0.0,
-        "Bit-Score": 5890.09,
-        "Align_length": 3450,
-        "Hit_Title": "gi|1995733154|gb|CP070995.1| Bifidobacterium longum subsp. longum strain KCTC 3128 chromosome, complete genome"
-    },
-    {
-        "Query_ID": "Cluster_3_outlet_08_seq003",
-        "Accession": "AP010888",
-        "Identity_PCT": 97.48,
-        "E-Value": 0.0,
-        "Bit-Score": 5890.09,
-        "Align_length": 3450,
-        "Hit_Title": "gi|320455049|dbj|AP010888.1| Bifidobacterium longum subsp. longum JCM 1217 DNA, complete genome"
-    },
-    {
-        "Query_ID": "Cluster_3_outlet_08_seq003",
-        "Accession": "LR134369",
-        "Identity_PCT": 97.48,
-        "E-Value": 0.0,
-        "Bit-Score": 5890.09,
-        "Align_length": 3450,
-        "Hit_Title": "gi|1540017970|emb|LR134369.1| Bifidobacterium longum strain NCTC11818 genome assembly, chromosome: 1"
-    },
-    {
-        "Query_ID": "Cluster_3_outlet_08_seq003",
-        "Accession": "OZ543646",
-        "Identity_PCT": 96.81,
-        "E-Value": 0.0,
-        "Bit-Score": 5762.67,
-        "Align_length": 3450,
-        "Hit_Title": "gi|3389075700|emb|OZ543646.1| Bifidobacterium longum strain CNGBoF3MHA01003B genome assembly, chromosome: 1"
-    },
-    {
-        "Query_ID": "Cluster_3_outlet_08_seq003",
-        "Accession": "OZ543518",
-        "Identity_PCT": 96.81,
-        "E-Value": 0.0,
-        "Bit-Score": 5762.67,
-        "Align_length": 3450,
-        "Hit_Title": "gi|3389075569|emb|OZ543518.1| Bifidobacterium longum strain CNGBmF3MHA01002B genome assembly, chromosome: 1"
-    },
-    {
-        "Query_ID": "Cluster_3_outlet_08_seq003",
-        "Accession": "OZ543291",
-        "Identity_PCT": 96.81,
-        "E-Value": 0.0,
-        "Bit-Score": 5762.67,
-        "Align_length": 3450,
-        "Hit_Title": "gi|3389075340|emb|OZ543291.1| Bifidobacterium longum strain CNGBmF3MHA01001B genome assembly, chromosome: 1"
-    },
-    {
-        "Query_ID": "Cluster_4_outlet_08_seq093",
-        "Accession": "CP035298",
-        "Identity_PCT": 97.12,
-        "E-Value": 0.0,
-        "Bit-Score": 5917.79,
-        "Align_length": 3507,
-        "Hit_Title": "gi|1678607650|gb|CP035298.1| Micrococcus luteus strain ATCC 4698 chromosome, complete genome"
-    },
-    {
-        "Query_ID": "Cluster_4_outlet_08_seq093",
-        "Accession": "LS483396",
-        "Identity_PCT": 97.12,
-        "E-Value": 0.0,
-        "Bit-Score": 5917.79,
-        "Align_length": 3507,
-        "Hit_Title": "gi|1403424449|emb|LS483396.1| Micrococcus luteus strain NCTC2665 genome assembly, chromosome: 1"
-    },
-    {
-        "Query_ID": "Cluster_4_outlet_08_seq093",
-        "Accession": "CP007437",
-        "Identity_PCT": 97.12,
-        "E-Value": 0.0,
-        "Bit-Score": 5917.79,
-        "Align_length": 3507,
-        "Hit_Title": "gi|758182997|gb|CP007437.1| Micrococcus luteus strain trpE16 genome"
-    },
-    {
-        "Query_ID": "Cluster_4_outlet_08_seq093",
-        "Accession": "CP001628",
-        "Identity_PCT": 97.12,
-        "E-Value": 0.0,
-        "Bit-Score": 5917.79,
-        "Align_length": 3507,
-        "Hit_Title": "gi|239837778|gb|CP001628.1| Micrococcus luteus NCTC 2665, complete genome"
-    },
-    {
-        "Query_ID": "Cluster_4_outlet_08_seq093",
-        "Accession": "CP066288",
-        "Identity_PCT": 96.49,
-        "E-Value": 0.0,
-        "Bit-Score": 5795.91,
-        "Align_length": 3507,
-        "Hit_Title": "gi|1949953231|gb|CP066288.1| Micrococcus luteus strain FDAARGOS_1034 chromosome"
-    },
-    {
-        "Query_ID": "Cluster_4_outlet_08_seq093",
-        "Accession": "CP176570",
-        "Identity_PCT": 96.46,
-        "E-Value": 0.0,
-        "Bit-Score": 5790.37,
-        "Align_length": 3507,
-        "Hit_Title": "gi|2873038046|gb|CP176570.1| Micrococcus luteus strain SZ.RS01 chromosome, complete genome"
-    },
-    {
-        "Query_ID": "Cluster_4_outlet_08_seq093",
-        "Accession": "CP041689",
-        "Identity_PCT": 96.46,
-        "E-Value": 0.0,
-        "Bit-Score": 5790.37,
-        "Align_length": 3507,
-        "Hit_Title": "gi|1796953946|gb|CP041689.1| Micrococcus luteus strain 10240 chromosome, complete genome"
-    },
-    {
-        "Query_ID": "Cluster_4_outlet_08_seq093",
-        "Accession": "CP046319",
-        "Identity_PCT": 96.46,
-        "E-Value": 0.0,
-        "Bit-Score": 5790.37,
-        "Align_length": 3507,
-        "Hit_Title": "gi|1780477794|gb|CP046319.1| Micrococcus luteus strain FDAARGOS_677 chromosome, complete genome"
-    },
-    {
-        "Query_ID": "Cluster_4_outlet_08_seq093",
-        "Accession": "CP025616",
-        "Identity_PCT": 96.46,
-        "E-Value": 0.0,
-        "Bit-Score": 5790.37,
-        "Align_length": 3507,
-        "Hit_Title": "gi|1666025147|gb|CP025616.2| Micrococcus luteus strain SGAir0127 chromosome, complete genome"
-    },
-    {
-        "Query_ID": "Cluster_4_outlet_08_seq093",
-        "Accession": "CP125290",
-        "Identity_PCT": 96.46,
-        "E-Value": 0.0,
-        "Bit-Score": 5790.37,
-        "Align_length": 3507,
-        "Hit_Title": "gi|2506638323|gb|CP125290.1| Micrococcus luteus strain TJPT4 chromosome, complete genome"
+        "Bit-Score": 5289.92,
+        "Align_length": 3320,
+        "Hit_Title": "gi|3342650916|gb|CP180988.1| Staphylococcus aureus strain AMM20230606barcode12 chromosome, complete genome"
     }
 ]
