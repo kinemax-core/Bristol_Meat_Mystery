@@ -34,7 +34,7 @@ dir.create(results_dir, showWarnings = FALSE, recursive = TRUE)
 
 # 2. using file tags to search and store files in local list variable
 fasta_files <- list.files(data_dir, pattern = "\\.fasta$", full.names = TRUE)
-cat("Loading", length(fasta_files), "FASTA files...\n")
+cat("Loading", length(fasta_files), "FASTA files")
 
 ```
 
@@ -44,7 +44,7 @@ cat("Loading", length(fasta_files), "FASTA files...\n")
 dna_set <- readDNAStringSet(fasta_files)
 
 # 2. Perform Multiple Sequence Alignment (MSA)- for easier distance calculations
-cat("Performing Multiple Sequence Alignment (MSA)...\n")
+cat("Multiple Sequence Alignment (MSA)")
 aligned_set <- AlignSeqs(dna_set, verbose = FALSE)
 
 # 3. storing the aligned seqs in a fasta file created using writeXStringSet function in repository
@@ -72,7 +72,7 @@ dist_dna <- dist.dna(aligned_dna_bin, model = "TN93")
 # GTR+G(4) is not available for ape::dist.dna which stops at TN93 so we will do analysis with TN93 and transsision into GTR for phylogenetic tree construction.
 
 # 7. Verify final dimensions 
-cat("Distance matrix dimensions:\n")
+cat("Distance matrix dimensions:")
 dim(as.matrix(dist_dna))
 as.matrix(dist_dna)[1:5, 1:5]
 
@@ -86,7 +86,7 @@ as.matrix(dist_dna)[1:5, 1:5]
 n_samples <- nrow(as.matrix(dist_dna))
 pcoa_all <- cmdscale(dist_dna, k = n_samples - 1, eig = TRUE)
 
-# 2. Calculating variance explained and defining eigen values for construction of lower dimensions
+# 2. Calculating variance explained and captured spectrum of the sequences by model
 eig_vals <- pcoa_all$eig
 var_per <- 100 * eig_vals / sum(eig_vals[eig_vals > 0])
 cum_var <- cumsum(var_per)
@@ -101,8 +101,8 @@ cat("Cumulative variance (Axes 1-5):", round(cum_var[5], 1), "%\n")
 num_axes <- min(10, length(var_per))
 
 plot(1:num_axes, var_per[1:num_axes], type = "b", pch = 19, col = "darkblue",
-     xlab = "PCoA Axis", ylab = "Percentage of Variance (%)",
-     main = "Scree Plot: Variance Explained by Top 10 PCoA Axes")
+     xlab = "PCoA Axis", ylab = "Variance (%)",
+     main = "Scree Plot: Variance 10 PCoA Axes")
 grid()
 
 # 4. Examine top 3 axes(which have major coverage) for visualization and clustering
@@ -180,7 +180,7 @@ pcoa_coords$Clusters <- factor(km_optimal$cluster)
 ggplot(pcoa_coords, aes(x= PCoA1, y = PCoA2, color = Clusters)) +
   geom_point(size = 3, alpha = 0.9) +
   labs(title = "PCoA of Bacterial Isolates Colored by Inferred Clusters",
-       subtitle = paste0("Optimal k = ", optimal_k, " determined via Silhouette Analysis"),
+       subtitle = paste0("Optimal k = ", optimal_k, "from Silhouette Analysis"),
        x = "PCoA Axis 1", y = "PCoA Axis 2") +
   theme_classic()
 
@@ -197,7 +197,7 @@ cluster_outlet_table <- table(Cluster = pcoa_coords$Clusters, Outlet = pcoa_coor
 print("--- Cluster vs Food Outlet ---")
 print(cluster_outlet_table)
 
-# 3. plotting a stacked bar graph for viewing the compositon of each cluster
+# 3. plotting a stacked bar graph for viewing the composition of each cluster
 ggplot(pcoa_coords, aes(x = Clusters, fill = Outlet)) +
   geom_bar(position = "fill") +
   labs(title = "Proportion of Food Outlets within Each Inferred Cluster",
